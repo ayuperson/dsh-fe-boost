@@ -1,0 +1,11 @@
+﻿# dsh-fe-boost bundle patch: inserts the plugin row into the web profile
+# roster. Applied as a profile bundle layer (the `dsh.bundle.patch` manifest
+# field) over dsh-base; activate with
+# `dsh plugin --profile <name> add link:G:/code/dsh-fe-boost`.
+#
+# The row is a bare host-only plugin by package name: the node half
+# (exports ".") runs in the host process and registers the fe_* agent tools
+# plus a system-prompt announcement. No browser half is shipped in P0.
+- insert:
+    - id: fe-boost
+      name: 'dsh-fe-boost'
