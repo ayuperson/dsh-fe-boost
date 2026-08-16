@@ -24,6 +24,10 @@ dsh plugin --profile web add dsh-fe-boost
 
 挂载后重启 GUI 会话，agent 的 systemPrompt 会注入插件宣告，五个 `fe_*` 工具立即可用。
 
+> 当前状态：已通过 `dsh plugin --profile web add link:G:/code/dsh-fe-boost` 挂载到本机 web profile
+> （`~/.dsh/profiles/web`），并加入 `dsh.profile.bundles`，其 `dsh.bundle.patch` 由 loader 自动应用。
+> 重启 dsh web 会话后生效。
+
 ## 开发
 
 ```bash
